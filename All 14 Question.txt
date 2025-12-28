@@ -1,0 +1,16 @@
+1.use different data type with assigning value
+2. Nested If-else if example
+3. example of switch case
+4. give an example of try - catch -finally
+5. give an example of unchecked
+6. give an example of pre fix and post fix increment
+7. give an example of arithmetic calculation using 5 variable with these operators ( +/-*)
+8. give an example of nullreferenceexception  , formatexception , overflowexception , argumentexception 
+through the usage of try-catch
+9. give an example of  a local function 
+10 . Example of Class-scope variables and Local scope variable
+
+11.give an example of overloading method
+12. give an example of optional parameter
+13. give an example of short circuit
+14. give an example of while , do-while , for loop respectively

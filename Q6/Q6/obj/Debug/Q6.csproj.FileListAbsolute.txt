@@ -1,0 +1,8 @@
+D:\Study\C#\MEvidance\Q6\Q6\bin\Debug\Q6.exe.config
+D:\Study\C#\MEvidance\Q6\Q6\bin\Debug\Q6.exe
+D:\Study\C#\MEvidance\Q6\Q6\bin\Debug\Q6.pdb
+D:\Study\C#\MEvidance\Q6\Q6\obj\Debug\Q6.csproj.AssemblyReference.cache
+D:\Study\C#\MEvidance\Q6\Q6\obj\Debug\Q6.csproj.CoreCompileInputs.cache
+D:\Study\C#\MEvidance\Q6\Q6\obj\Debug\Q6.exe
+D:\Study\C#\MEvidance\Q6\Q6\obj\Debug\Q6.pdb
+D:\Study\C#\MEvidance\Q6\Q6\obj\Debug\Q6.exe.config

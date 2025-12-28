@@ -1,0 +1,7 @@
+D:\Study\C#\MEvidance\Q14\Q14\bin\Debug\Q14.exe.config
+D:\Study\C#\MEvidance\Q14\Q14\bin\Debug\Q14.exe
+D:\Study\C#\MEvidance\Q14\Q14\bin\Debug\Q14.pdb
+D:\Study\C#\MEvidance\Q14\Q14\obj\Debug\Q14.csproj.AssemblyReference.cache
+D:\Study\C#\MEvidance\Q14\Q14\obj\Debug\Q14.csproj.CoreCompileInputs.cache
+D:\Study\C#\MEvidance\Q14\Q14\obj\Debug\Q14.exe
+D:\Study\C#\MEvidance\Q14\Q14\obj\Debug\Q14.pdb

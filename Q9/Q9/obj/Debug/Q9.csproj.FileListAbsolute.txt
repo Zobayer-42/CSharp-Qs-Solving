@@ -1,0 +1,8 @@
+D:\Study\C#\MEvidance\Q9\Q9\bin\Debug\Q9.exe.config
+D:\Study\C#\MEvidance\Q9\Q9\bin\Debug\Q9.exe
+D:\Study\C#\MEvidance\Q9\Q9\bin\Debug\Q9.pdb
+D:\Study\C#\MEvidance\Q9\Q9\obj\Debug\Q9.csproj.AssemblyReference.cache
+D:\Study\C#\MEvidance\Q9\Q9\obj\Debug\Q9.csproj.CoreCompileInputs.cache
+D:\Study\C#\MEvidance\Q9\Q9\obj\Debug\Q9.exe
+D:\Study\C#\MEvidance\Q9\Q9\obj\Debug\Q9.pdb
+D:\Study\C#\MEvidance\Q9\Q9\obj\Debug\Q9.exe.config
